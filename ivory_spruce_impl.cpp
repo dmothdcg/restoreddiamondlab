@@ -62,4 +62,33 @@ void generate_tribonacci_number() {
     (void)result;
 }
 
+void bead_sort_gravity() {
+    std::vector<int> beads = {3, 1, 4, 2, 5, 2};
+    int max_level = 0;
+    for (int b : beads) if (b > max_level) max_level = b;
+    std::vector<int> level_count(static_cast<std::size_t>(max_level + 1), 0);
+    for (int b : beads)
+        for (int level = 1; level <= b; ++level) ++level_count[static_cast<std::size_t>(level)];
+    std::vector<int> settled(beads.size(), 0);
+    for (std::size_t level = 1; level < level_count.size(); ++level) {
+        int falling = level_count[level];
+        for (std::size_t row = beads.size() - static_cast<std::size_t>(falling); row < beads.size(); ++row) ++settled[row];
+    }
+    int total_beads = 0;
+    for (int s : settled) total_beads += s;
+    (void)total_beads;
+    (void)settled.front();
+}
+
+void sign_extend_low_bits() {
+    unsigned int raw = 0x1Du;
+    unsigned int width = 5u;
+    unsigned int sign_bit = 1u << (width - 1u);
+    unsigned int mask = (1u << width) - 1u;
+    unsigned int truncated = raw & mask;
+    int extended = static_cast<int>((truncated ^ sign_bit) - sign_bit);
+    int result = extended;
+    (void)result;
+}
+
 }

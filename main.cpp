@@ -10,6 +10,8 @@ int main() {
     ivory_spruce::compute_second_largest();
     ivory_spruce::test_point_inside_triangle();
     ivory_spruce::generate_tribonacci_number();
+    ivory_spruce::bead_sort_gravity();
+    ivory_spruce::sign_extend_low_bits();
     placid_haven();
     prime_ember();
     quiet_delta();
