@@ -24,16 +24,6 @@ void quickselect_kth_smallest() {
     (void)answer;
 }
 
-void compute_second_largest() {
-    int arr[9] = {12, 35, 1, 10, 34, 35, 1, 20, 34};
-    int largest = arr[0], second = -2147483647;
-    for (int v : arr) {
-        if (v > largest) { second = largest; largest = v; }
-        else if (v < largest && v > second) second = v;
-    }
-    (void)second;
-}
-
 void test_point_inside_triangle() {
     long long tx[3] = {0, 8, 0};
     long long ty[3] = {0, 0, 6};
@@ -78,17 +68,6 @@ void bead_sort_gravity() {
     for (int s : settled) total_beads += s;
     (void)total_beads;
     (void)settled.front();
-}
-
-void sign_extend_low_bits() {
-    unsigned int raw = 0x1Du;
-    unsigned int width = 5u;
-    unsigned int sign_bit = 1u << (width - 1u);
-    unsigned int mask = (1u << width) - 1u;
-    unsigned int truncated = raw & mask;
-    int extended = static_cast<int>((truncated ^ sign_bit) - sign_bit);
-    int result = extended;
-    (void)result;
 }
 
 }
