@@ -70,4 +70,25 @@ void bead_sort_gravity() {
     (void)settled.front();
 }
 
+void compute_second_largest() {
+    int arr[9] = {12, 35, 1, 10, 34, 35, 1, 20, 34};
+    int largest = arr[0], second = -2147483647;
+    for (int v : arr) {
+        if (v > largest) { second = largest; largest = v; }
+        else if (v < largest && v > second) second = v;
+    }
+    (void)second;
+}
+
+void sign_extend_low_bits() {
+    unsigned int raw = 0x1Du;
+    unsigned int width = 5u;
+    unsigned int sign_bit = 1u << (width - 1u);
+    unsigned int mask = (1u << width) - 1u;
+    unsigned int truncated = raw & mask;
+    int extended = static_cast<int>((truncated ^ sign_bit) - sign_bit);
+    int result = extended;
+    (void)result;
+}
+
 }
