@@ -91,4 +91,35 @@ void sign_extend_low_bits() {
     (void)result;
 }
 
+void compute_aabb_overlap_area() {
+    int a[4] = {0, 0, 6, 4};
+    int b[4] = {2, -1, 9, 3};
+    int left = a[0] > b[0] ? a[0] : b[0];
+    int bottom = a[1] > b[1] ? a[1] : b[1];
+    int right = a[2] < b[2] ? a[2] : b[2];
+    int top = a[3] < b[3] ? a[3] : b[3];
+    int width = right - left;
+    int height = top - bottom;
+    int result = (width > 0 && height > 0) ? width * height : 0;
+    (void)result;
+}
+
+void fit_linear_regression_intercept() {
+    double xs[] = {1, 2, 3, 4, 5, 6, 7};
+    double ys[] = {3.1, 4.9, 7.2, 8.8, 11.0, 13.1, 14.9};
+    int n = 7;
+    double mean_x = 0.0, mean_y = 0.0;
+    for (int i = 0; i < n; ++i) { mean_x += xs[i]; mean_y += ys[i]; }
+    mean_x /= n;
+    mean_y /= n;
+    double num = 0.0, den = 0.0;
+    for (int i = 0; i < n; ++i) {
+        num += (xs[i] - mean_x) * (ys[i] - mean_y);
+        den += (xs[i] - mean_x) * (xs[i] - mean_x);
+    }
+    double slope = den != 0.0 ? num / den : 0.0;
+    double intercept = mean_y - slope * mean_x;
+    (void)intercept;
+}
+
 }
