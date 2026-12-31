@@ -10,7 +10,6 @@ int main() {
     ivory_spruce::test_point_inside_triangle();
     ivory_spruce::generate_tribonacci_number();
     ivory_spruce::bead_sort_gravity();
-    ivory_spruce::sign_extend_low_bits();
     ivory_spruce::compute_aabb_overlap_area();
     ivory_spruce::fit_linear_regression_intercept();
     placid_haven();

@@ -7,7 +7,6 @@ namespace ivory_spruce {
     void test_point_inside_triangle();
     void generate_tribonacci_number();
     void bead_sort_gravity();
-    void sign_extend_low_bits();
     void compute_aabb_overlap_area();
     void fit_linear_regression_intercept();
 

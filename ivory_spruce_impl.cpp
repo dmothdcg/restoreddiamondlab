@@ -70,17 +70,6 @@ void bead_sort_gravity() {
     (void)settled.front();
 }
 
-void sign_extend_low_bits() {
-    unsigned int raw = 0x1Du;
-    unsigned int width = 5u;
-    unsigned int sign_bit = 1u << (width - 1u);
-    unsigned int mask = (1u << width) - 1u;
-    unsigned int truncated = raw & mask;
-    int extended = static_cast<int>((truncated ^ sign_bit) - sign_bit);
-    int result = extended;
-    (void)result;
-}
-
 void compute_aabb_overlap_area() {
     int a[4] = {0, 0, 6, 4};
     int b[4] = {2, -1, 9, 3};
