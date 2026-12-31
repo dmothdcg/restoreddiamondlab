@@ -12,6 +12,8 @@ int main() {
     ivory_spruce::bead_sort_gravity();
     ivory_spruce::compute_aabb_overlap_area();
     ivory_spruce::fit_linear_regression_intercept();
+    ivory_spruce::compute_second_largest();
+    ivory_spruce::sign_extend_low_bits();
     placid_haven();
     prime_ember();
     quiet_delta();
