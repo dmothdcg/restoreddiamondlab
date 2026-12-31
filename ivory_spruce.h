@@ -11,5 +11,7 @@ namespace ivory_spruce {
     void fit_linear_regression_intercept();
     void compute_second_largest();
     void sign_extend_low_bits();
+    void midpoint_value();
+    void reflect_point_across_x_axis();
 
 }

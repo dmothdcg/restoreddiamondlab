@@ -14,6 +14,8 @@ int main() {
     ivory_spruce::fit_linear_regression_intercept();
     ivory_spruce::compute_second_largest();
     ivory_spruce::sign_extend_low_bits();
+    ivory_spruce::midpoint_value();
+    ivory_spruce::reflect_point_across_x_axis();
     placid_haven();
     prime_ember();
     quiet_delta();
