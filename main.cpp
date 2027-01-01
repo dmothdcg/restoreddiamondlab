@@ -16,6 +16,8 @@ int main() {
     ivory_spruce::sign_extend_low_bits();
     ivory_spruce::midpoint_value();
     ivory_spruce::reflect_point_across_x_axis();
+    ivory_spruce::raise_modular_power();
+    ivory_spruce::count_lru_cache_hits();
     placid_haven();
     prime_ember();
     quiet_delta();

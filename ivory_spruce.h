@@ -13,5 +13,7 @@ namespace ivory_spruce {
     void sign_extend_low_bits();
     void midpoint_value();
     void reflect_point_across_x_axis();
+    void raise_modular_power();
+    void count_lru_cache_hits();
 
 }
